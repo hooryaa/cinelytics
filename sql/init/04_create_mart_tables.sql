@@ -1,0 +1,3 @@
+-- Mart tables are now defined and built by DBT.
+-- The raw, staging, and audit schemas remain initialized by SQL bootstrap scripts.
+-- DBT is the canonical source of truth for mart definitions in this project.

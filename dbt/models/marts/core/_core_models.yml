@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: dim_movie
+    description: 'Movie dimension table for the CINELYTICS star schema'
+    columns:
+      - name: movie_sk
+        description: 'Surrogate key for movie dimension'
+        tests:
+          - unique
+          - not_null
+      - name: tmdb_id
+        tests:
+          - unique
+          - not_null
+      - name: title
+        tests:
+          - not_null
+  - name: dim_date
+    description: 'Date dimension for movie release dates'
+    columns:
+      - name: date_key
+        description: 'Surrogate key for the date dimension'
+        tests:
+          - unique
+          - not_null
+      - name: full_date
+        description: 'Full calendar date'
+        tests:
+          - not_null
+      - name: year
+        description: 'Release year'
+        tests:
+          - not_null
+  - name: dim_genre
+    description: 'Movie genre dimension'
+    columns:
+      - name: genre_sk
+        tests:
+          - unique
+          - not_null
+      - name: genre_name
+        tests:
+          - not_null
+  - name: dim_director
+    description: 'Director dimension'
+    columns:
+      - name: director_sk
+        tests:
+          - unique
+          - not_null
+      - name: director
+        tests:
+          - not_null
+  - name: dim_studio
+    description: 'Production company dimension'
+    columns:
+      - name: studio_sk
+        tests:
+          - unique
+          - not_null
+      - name: studio_name
+        tests:
+          - not_null

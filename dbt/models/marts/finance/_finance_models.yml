@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: fact_box_office
+    description: 'Financial fact table with revenue and cost estimates'
+    columns:
+      - name: tmdb_id
+        tests:
+          - not_null
+      - name: worldwide_revenue
+        tests:
+          - not_null
+          - expression:
+              sql: "worldwide_revenue >= 0"
+
+  - name: fact_movie_genre
+    description: 'Bridge table between movies and genres'
+    columns:
+      - name: tmdb_id
+        tests:
+          - not_null
+      - name: genre
+        tests:
+          - not_null

@@ -1,0 +1,60 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: movies
+  - name: staging
+    schema: staging
+    tables:
+      - name: movies
+
+models:
+  - name: stg_movies
+    description: 'Staging model for normalized movie records'
+    columns:
+      - name: tmdb_id
+        description: 'The TMDB movie ID'
+      - name: imdb_id
+        description: 'The IMDb movie ID'
+      - name: title
+        description: 'Movie title'
+      - name: original_title
+        description: 'Original title from the source payload'
+      - name: release_date
+        description: 'Release date of the movie'
+      - name: release_year
+        description: 'Release year derived from release_date'
+      - name: budget
+        description: 'Production budget in USD'
+      - name: revenue
+        description: 'Worldwide revenue in USD'
+      - name: vote_average
+        description: 'TMDB average vote score'
+      - name: vote_count
+        description: 'TMDB vote count'
+      - name: popularity
+        description: 'TMDB popularity score'
+      - name: genres
+        description: 'Movie genres'
+      - name: production_companies
+        description: 'Production companies'
+      - name: production_countries
+        description: 'Production countries'
+      - name: language
+        description: 'Primary spoken language'
+      - name: original_language
+        description: 'Original language of the movie'
+      - name: runtime
+        description: 'Runtime in minutes'
+      - name: director
+        description: 'Movie director'
+      - name: main_cast
+        description: 'Main cast names'
+      - name: has_financial_data
+        description: 'Flag indicating if budget and revenue are present'
+      - name: quality_flags
+        description: 'Data quality metadata'
+      - name: loaded_at
+        description: 'Timestamp when the record was loaded into staging'

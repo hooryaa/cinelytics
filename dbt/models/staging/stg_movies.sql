@@ -1,0 +1,31 @@
+{{
+    config(
+        materialized='view',
+        schema='staging'
+    )
+}}
+
+select
+    tmdb_id,
+    imdb_id,
+    title,
+    original_title,
+    release_date,
+    release_year,
+    budget,
+    revenue,
+    vote_count,
+    vote_average,
+    popularity,
+    genres,
+    production_companies,
+    production_countries,
+    language,
+    runtime,
+    original_language,
+    director,
+    main_cast,
+    has_financial_data,
+    quality_flags,
+    loaded_at
+from {{ source('staging', 'movies') }}

@@ -1,0 +1,60 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.*
+.env.local
+
+# Virtual environments
+.venv/
+.venv-*
+venv/
+venv/*
+
+# Python build / packaging
+dist/
+build/
+pip-wheel-metadata/
+*.egg-info/
+
+# Caches and test outputs
+.pytest_cache/
+.mypy_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Terraform
+.terraform/
+
+# Logs and temporary files
+*.log
+*.bak
+*.swp
+*.tmp
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Project-specific
+target/
+dbt_packages/
+logs/
+
